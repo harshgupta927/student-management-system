@@ -174,3 +174,5 @@ git pull origin main
 - **[Windows Local Setup Guide](LOCAL_SETUP_GUIDE.md)**: Detailed step-by-step instructions for installing Python, configuring virtual environments, running migrations, and launching servers on Windows.
 - **[Cloud Deployment Guide](DEPLOYMENT_GUIDE.md)**: Comprehensive A-to-V walkthrough covering Supabase PostgreSQL, GitHub repository setup, Render backend deployment, automated migrations, Netlify static hosting, and monitoring live logs.
 - **[Classroom Teaching Demonstrations](TEACHING_DEMO.md)**: 10 structured classroom demonstration scripts for instructors with action steps, expected student observations, core concepts, and verification results.
+#   s t u d e n t - m a n a g e m e n t - s y s t e m  
+ 
